@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Book Studio Offline</string>
+    <string name="saved_locally">Zapisano lokalnie</string>
+    <string name="saving_locally">Zapisywanie…</string>
+</resources>

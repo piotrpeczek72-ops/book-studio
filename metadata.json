@@ -1,0 +1,6 @@
+{
+  "name": "Book Studio Offline",
+  "description": "Offline'owy warsztat do pisania długich książek: rozdziały, tryb skupienia, biblia świata, oś czasu, narzędzia i eksport Markdown/JSON.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
